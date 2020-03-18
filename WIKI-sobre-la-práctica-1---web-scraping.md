@@ -3,7 +3,7 @@
 
 ## **Ficheros entregados:**
 - fichero en PDF con la memoria de la práctica
-- fichero notebook con el código en python
+- fichero Notebook con el código en python
 - fichero CSV con los datos
 
 ## **Miembros equipo:**
