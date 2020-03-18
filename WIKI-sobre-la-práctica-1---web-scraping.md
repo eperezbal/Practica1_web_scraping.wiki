@@ -1,5 +1,5 @@
-**## Descripción práctica:**
-Práctica 1 de la asignatura de Tipología y ciclo de vida de los datos, del Máster en Ciencia de Datos de la UOC.
+## **Descripción práctica:**
+- Práctica 1 de la asignatura de Tipología y ciclo de vida de los datos, del Máster en Ciencia de Datos de la UOC.
 
 **## Ficheros entregados:**
 - fichero en PDF con la memoria de la práctica
