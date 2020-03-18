@@ -11,5 +11,5 @@
 - Enrique Pérez B.
 
 ## **Bibliografia:**
-- Libro de web scraping
+- Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
 - Páginas web sobre el tema
